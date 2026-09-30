@@ -9,6 +9,5 @@
 [診断結果の詳細はこちら](Results)
 
 ### ゲームへのリンク
-[こちらのリンクから遊べます。]
-(https://huangchuanbian271-beep.github.io/assessment.html)
+[こちらのリンクから遊べます。](https://huangchuanbian271-beep.github.io/assessment.html)
 
